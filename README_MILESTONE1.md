@@ -35,3 +35,10 @@ Double-click / run `build_exe.bat` (needs Python 3.9 + internet once). Result: `
 
 Music: Battle for Wesnoth and SuperTux (open-source games). Licenses and credits per track are in
 their repositories: https://github.com/wesnoth/wesnoth , https://github.com/SuperTux/supertux
+
+## Links
+
+- Demo video: https://cisasuedu-my.sharepoint.com/:v:/r/personal/2022170277_cis_asu_edu_eg/_layouts/15/stream.aspx?id=%2Fpersonal%2F2022170277%5Fcis%5Fasu%5Fedu%5Feg%2FDocuments%2FDocuments%2FScreen%20Recording%202026%2D12%2D13%20123016%2Emp4&share=cQpqT7YC2oVJSrOAvP9uSGl1EgUD0DJNsRE126ThBUwd51kz1A
+- Executable (Windows): https://cisasuedu-my.sharepoint.com/:u:/r/personal/2022170277_cis_asu_edu_eg/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F2022170277%5Fcis%5Fasu%5Fedu%5Feg%2FDocuments%2FDocuments%2Fdist%2Ezip&parent=%2Fpersonal%2F2022170277%5Fcis%5Fasu%5Fedu%5Feg%2FDocuments%2FDocuments&share=cQrSI9Zo1jg%5FTqt9eD2kHr4EEgUDfKuaye6UMLJr3g23u%2DNNXg
+
+Extract the whole zip before running SongRecognizer.exe.
