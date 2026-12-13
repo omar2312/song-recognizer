@@ -1,0 +1,42 @@
+Database: 50 songs, 138.5 minutes, 1,908,365 hashes
+Test clips: 200 x 3.0 s, seed 2024
+
+condition                        top-1  accepted  wrong  conf.
+---------------------------------------------------------------
+clean                           100.0%    100.0%      0  97.2%
+white noise 20 dB               100.0%    100.0%      0  96.0%
+white noise 10 dB                99.0%     98.5%      0  92.0%
+white noise 5 dB                 99.0%     97.0%      0  87.3%
+white noise 0 dB                 97.5%     93.5%      0  78.3%
+white noise -5 dB                93.5%     80.5%      0  57.9%
+pink noise 5 dB                  98.0%     97.5%      0  88.7%
+pink noise 0 dB                  96.0%     88.5%      0  75.6%
+volume x0.05                    100.0%    100.0%      0  97.2%
+phone + room + 10 dB noise       99.5%     97.5%      0  86.7%
+MP3 32 kbps                     100.0%    100.0%      0  96.9%
+other music 5 dB                 99.0%     96.5%      0  89.8%
+
+top-1    : the correct song ranked first
+accepted : ranked first AND passed the reliability rule (what the app reports)
+wrong    : clips for which the app reported a wrong song
+
+Rejection of songs that are not in the database
+  clean                7 false matches out of 84 (8.3 %)
+  white noise 5 dB     4 false matches out of 84 (4.8 %)
+
+Speed (clean 3.0 s clips at the file's own sample rate)
+  query processing (ms)      mean     44.91   95th pct     49.56
+  hash lookups (ms)          mean      0.88   95th pct      1.05
+  offset voting (ms)         mean     13.93   95th pct     27.13
+  total recognition (ms)     mean     59.72   95th pct     74.81
+  average lookup (us)        mean      0.50   95th pct      0.65
+  average probes             mean      1.11   95th pct      1.16
+  lookups per query          mean   1761.02   95th pct   1868.20
+
+Lookup cost versus database size (O(1) check)
+  songs       hashes  lookup (us)  probes
+     10      487,650        0.310    1.78
+     20      808,255        0.252    1.27
+     30    1,084,069        0.251    1.35
+     40    1,557,063        0.240    1.10
+     50    1,908,365        0.257    1.11
