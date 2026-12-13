@@ -1,0 +1,6 @@
+__pycache__/
+build/
+dist/
+*.spec
+last_test_clip.wav
+clip.wav

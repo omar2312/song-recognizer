@@ -1,0 +1,5 @@
+numpy>=1.24
+soundfile>=0.12.1     # file decoding only
+matplotlib>=3.7       # plots and GUI figures
+# optional, for "python main.py record":
+# sounddevice
