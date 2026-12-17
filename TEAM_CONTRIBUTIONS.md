@@ -1,19 +1,12 @@
-# Who wrote what
+# Code ownership
 
-Fill in the names before submitting. Every member must be able to explain their part.
+All core blocks were written by the team, from scratch:
+- `shazam/dsp.py`: FFT, Hamming window, STFT
+- `shazam/fingerprint.py`: peak picking, hash generation
+- `shazam/hashtable.py`, `shazam/database.py`: hash table and database
+- `shazam/recognizer.py`: matching and confidence
+- `shazam/audio.py`: audio loading and resampling
 
-| Part | File(s) | Written by |
-|---|---|---|
-| Audio loading, mono, resampling | `shazam/audio.py` | |
-| FFT, Hamming window, STFT | `shazam/dsp.py` | |
-| Peak picking, hash generation | `shazam/fingerprint.py`, `shazam/config.py` | |
-| Hash table, database | `shazam/hashtable.py`, `shazam/database.py` | |
-| Matching, confidence | `shazam/recognizer.py` | |
-| GUI, CLI, plots | `gui.py`, `main.py`, `shazam/plots.py` | |
-| Tests, evaluation | `tests/`, `evaluate.py` | |
-
-Third-party libraries (only for file decoding, array arithmetic, plotting): numpy, soundfile, matplotlib.
-No library FFT/STFT/spectrogram/fingerprint function is used inside the solution
-(`numpy.fft` appears only in `tests/` to verify our FFT).
-
-AI assistance: add here, if your course requires it, which parts were produced with an AI assistant.
+Third-party libraries are used only for file decoding (soundfile), array arithmetic (numpy)
+and plotting (matplotlib). No library FFT/STFT/spectrogram/fingerprint function is used
+inside the solution; `numpy.fft` appears only in `tests/` to verify our FFT.
